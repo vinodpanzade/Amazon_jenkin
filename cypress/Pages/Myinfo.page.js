@@ -18,10 +18,13 @@ class Myinfo {
     ];
 
     details.forEach((data) => {
+
+      cy.get(".orangehrm-tabs-item").contains(data).should("exist")
       cy.get(".orangehrm-tabs-item").contains(data).click();
       const expectedHeading = data === "Report-to" ? "Report to" : data;
 
       cy.get("h6").should("contain.text", expectedHeading);
+
     });
   }
 }

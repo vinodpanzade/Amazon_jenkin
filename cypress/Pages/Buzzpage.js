@@ -1,11 +1,14 @@
 class Buzzpage {
   buzzfeature() {
+
+ 
     // cy.get("span").contains("Buzz").click()
     // cy.get("h6").contains("Buzz")
     cy.contains("Buzz").should("exist").click();
     cy.get("h6").contains("Buzz");
     cy.contains("Buzz Newsfeed").should("exist");
 
+    
     //check the correct url of profile photo
     cy.get(".orangehrm-buzz-profile-image img")
       .should("have.attr", "src")
